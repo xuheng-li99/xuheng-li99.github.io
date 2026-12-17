@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xuheng Li</title>
   <link rel="stylesheet" href="style.css?v=20261116-wider-content" />
-  <link rel="preload" href="publications.json?v=20261116-cofirst-order" as="fetch" />
+  <link rel="preload" href="publications.json?v=20261217-iclr27" as="fetch" />
 </head>
 <body>
 
@@ -62,6 +62,25 @@
         <h2 class="section-title"><span class="section-emoji" aria-hidden="true">🎉</span>News</h2>
         <div class="section-body">
           <ul class="news-list">
+            <li>
+              <span class="news-date">Dec 2026</span>
+              <div class="news-body">
+                <p>
+                  Two papers accepted to ICLR 2027!
+                </p>
+                <ul style="margin: 0.4rem 0 0 1.2rem; font-size: 0.95rem;">
+                  <li>
+                    <a href="https://arxiv.org/abs/2610.02798">Muon Learns Facts Better: Understanding the Role of Spectral Orthogonalization</a>
+                  </li>
+                  <li style="margin-top: 0.5rem;">
+                    <a href="https://arxiv.org/abs/2609.33011">Saturation-Insensitive Dueling Bandits with General Function Approximation</a>
+                  </li>
+                </ul>
+                <p style="margin-top: 0.5rem;">
+                  Our paper MirrorTD: Constraint-Aware Diffusion Models for Mixed-Type EHR Time Series Generation is accepted by TMLR!
+                </p>
+              </div>
+            </li>
             <li>
               <span class="news-date">Sep 2026</span>
               <div class="news-body">
@@ -134,7 +153,7 @@
   <!-- ── Footer ─────────────────────────────────────────────── -->
   <footer>
     <div class="container">
-      © 2026 Xuheng Li · Last updated November 2026
+      © 2026 Xuheng Li · Last updated December 2026
     </div>
   </footer>
 
@@ -153,6 +172,9 @@
         let v = `In Proc. of ${pub.conference_name}`;
         if (pub.conference_location) v += ` · ${pub.conference_location}`;
         return v;
+      }
+      if (pub.type === "journal" && pub.journal_name) {
+        return pub.journal_name;
       }
       return "";
     }
@@ -227,7 +249,7 @@
         </section>`;
     }
 
-    fetch("publications.json?v=20261116-cofirst-order")
+    fetch("publications.json?v=20261217-iclr27")
       .then(r => r.json())
       .then(pubs => {
         const container = document.getElementById("pub-container");

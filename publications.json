@@ -1,5 +1,27 @@
 [
     {
+        "title": "Muon Learns Facts Better: Understanding the Role of Spectral Orthogonalization",
+        "authors": "Xuheng Li, Qiwei Di, Yuan Cao, Quanquan Gu",
+        "type": "conference",
+        "research_area": "optimization",
+        "year": 2027,
+        "conference_name": "the 15th International Conference on Learning Representations (ICLR)",
+        "pdf": "https://arxiv.org/pdf/2610.02798",
+        "arxiv": "https://arxiv.org/abs/2610.02798",
+        "image": "img/Muon Learns Facts Better.svg"
+    },
+    {
+        "title": "Saturation-Insensitive Dueling Bandits with General Function Approximation",
+        "authors": "Chenggong Zhang, Xuheng Li, Qiwei Di, Weitong Zhang, Quanquan Gu",
+        "type": "conference",
+        "research_area": "rl-llm",
+        "year": 2027,
+        "conference_name": "the 15th International Conference on Learning Representations (ICLR)",
+        "pdf": "https://arxiv.org/pdf/2609.33011",
+        "arxiv": "https://arxiv.org/abs/2609.33011",
+        "image": "img/Saturation-Insensitive Dueling Bandits.svg"
+    },
+    {
         "title": "Settling the Burn-in Gap: Sharp Risk Bounds for Tail-Averaged SGD in Linear Regression",
         "authors": "Qingyue Zhao*, Xuheng Li*, Quanquan Gu",
         "type": "preprint",
@@ -19,14 +41,12 @@
         "image": "img/High-Probability Regret Bounds.png"
     },
     {
-        "title": "Muon Learns Facts Better: Understanding the Role of Spectral Orthogonalization",
-        "authors": "Xuheng Li, Qiwei Di, Yuan Cao, Quanquan Gu",
-        "type": "preprint",
-        "research_area": "optimization",
+        "title": "MirrorTD: Constraint-Aware Diffusion Models for Mixed-Type EHR Time Series Generation",
+        "authors": "Xuheng Li, Shiyuan Zhang, Melika Emami, Mohit Yadav, Jun Han, Robert E. Tillman, Quanquan Gu",
+        "type": "journal",
+        "research_area": "sampling",
         "year": 2026,
-        "pdf": "https://arxiv.org/pdf/2610.02798",
-        "arxiv": "https://arxiv.org/abs/2610.02798",
-        "image": "img/Muon Learns Facts Better.svg"
+        "journal_name": "Transactions on Machine Learning Research (TMLR)"
     },
     {
         "title": "Query-Efficient Rejection Sampling for Parallel Masked Diffusion",
@@ -48,16 +68,6 @@
         "image": "img/Understanding Off-vs On-Policy Distillation.svg"
     },
     {
-        "title": "Saturation-Insensitive Dueling Bandits with General Function Approximation",
-        "authors": "Chenggong Zhang, Xuheng Li, Qiwei Di, Weitong Zhang, Quanquan Gu",
-        "type": "preprint",
-        "research_area": "rl-llm",
-        "year": 2026,
-        "pdf": "https://arxiv.org/pdf/2609.33011",
-        "arxiv": "https://arxiv.org/abs/2609.33011",
-        "image": "img/Saturation-Insensitive Dueling Bandits.svg"
-    },
-    {
         "title": "Dimension-Independent Convergence of Underdamped Langevin Monte Carlo in KL Divergence",
         "authors": "Shiyuan Zhang*, Qiwei Di*, Xuheng Li*, Quanquan Gu",
         "type": "conference",
@@ -77,9 +87,9 @@
         "research_area": "rl-llm",
         "year": 2026,
         "conference_name": "the 14th International Conference on Learning Representations (ICLR)",
+        "conference_location": "Rio de Janeiro, Brazil",
         "pdf": "https://openreview.net/pdf?id=a6CVQpjbXq",
         "openreview": "https://openreview.net/forum?id=a6CVQpjbXq",
-        "conference_location": "Rio de Janeiro, Brazil",
         "arxiv": "https://arxiv.org/abs/2510.03199",
         "image": "img/Best-of-Majority.png"
     },
@@ -100,9 +110,9 @@
         "research_area": "rl-llm",
         "year": 2025,
         "conference_name": "the 39th Conference on Neural Information Processing Systems (NeurIPS)",
+        "conference_location": "San Diego, California, USA",
         "pdf": "https://openreview.net/pdf?id=eGpI9rz1Pw",
         "openreview": "https://openreview.net/forum?id=eGpI9rz1Pw",
-        "conference_location": "San Diego, California, USA",
         "arxiv": "https://arxiv.org/abs/2511.02123",
         "image": "img/Variance-Aware Feel-Good.png"
     },
@@ -113,9 +123,9 @@
         "research_area": "rl-llm",
         "year": 2024,
         "conference_name": "the 41st International Conference on Machine Learning (ICML)",
+        "conference_location": "Vienna, Austria",
         "pdf": "https://openreview.net/pdf?id=l9ga3iQuHt",
         "openreview": "https://openreview.net/forum?id=l9ga3iQuHt",
-        "conference_location": "Vienna, Austria",
         "arxiv": "https://arxiv.org/abs/2404.06013",
         "image": "img/Feel-Good Thompson.png"
     },
@@ -126,9 +136,9 @@
         "research_area": "optimization",
         "year": 2024,
         "conference_name": "the 12th International Conference on Learning Representations (ICLR)",
+        "conference_location": "Vienna, Austria",
         "pdf": "https://openreview.net/pdf?id=AcoXPIPh4A",
         "openreview": "https://openreview.net/forum?id=AcoXPIPh4A",
-        "conference_location": "Vienna, Austria",
         "arxiv": "https://arxiv.org/abs/2311.14222",
         "image": "img/Risk Bounds of Accelerated SGD.png"
     }
