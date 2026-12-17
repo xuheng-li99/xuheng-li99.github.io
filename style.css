@@ -527,10 +527,6 @@ section {
    Research & Publications
    ===================================================== */
 .research-theme {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  column-gap: 1.5rem;
-  align-items: start;
   margin-bottom: 3rem;
   scroll-margin-top: calc(var(--nav-height) + 16px);
 }
@@ -540,7 +536,11 @@ section {
 }
 
 .research-theme-heading {
-  padding: 0.2rem 0 0.4rem 1.1rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+  padding: 0.15rem 0 0.15rem 1rem;
   border-left: 4px solid var(--color-block-light);
   transition: border-color 0.15s;
 }
@@ -550,8 +550,7 @@ section {
 }
 
 .research-theme-number {
-  display: block;
-  margin-bottom: 0.2rem;
+  flex-shrink: 0;
   color: var(--color-emphasis);
   font-size: 0.75rem;
   font-weight: 700;
@@ -637,12 +636,7 @@ footer {
   }
 
   .research-theme {
-    display: block;
     margin-bottom: 2.5rem;
-  }
-
-  .research-theme-heading {
-    margin-bottom: 0.8rem;
   }
 
   .research-theme-heading h3 {
