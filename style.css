@@ -504,6 +504,18 @@ section {
   font-variant-numeric: tabular-nums;
 }
 
+.pub-title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.pub-title a:hover,
+.pub-title a:focus-visible {
+  color: var(--color-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .pub-authors {
   font-size: 0.9rem;
   color: #465260;
