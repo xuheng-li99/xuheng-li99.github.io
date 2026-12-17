@@ -4,10 +4,10 @@
 :root {
   --color-bg:           #ffffff;
   --color-text:         #000000;
-  --color-block-light:  rgb(205, 216, 227);   /* muted steel blue-grey */
-  --color-block-dark:   rgb( 74, 101, 128);   /* deeper slate blue     */
-  --color-emphasis:     rgb(158,  58,  43);   /* terracotta / rust red */
-  --color-link:         rgb( 96, 130, 166);   /* muted blue-grey link  */
+  --color-block-light:  rgb(201, 215, 233);   /* light slate blue       */
+  --color-block-dark:   rgb( 62,  96, 137);   /* deeper slate blue      */
+  --color-emphasis:     rgb(161,  56,  40);   /* terracotta / rust red  */
+  --color-link:         rgb( 80, 125, 180);   /* slate blue link        */
 
   --font-sans: "Aptos", "Segoe UI", -apple-system, BlinkMacSystemFont,
                Helvetica, Arial, sans-serif;
@@ -525,7 +525,7 @@ section {
   font-style: normal;
   font-weight: 700;
   color: var(--color-block-dark);
-  background: rgba(205, 216, 227, 0.5);
+  background: rgba(201, 215, 233, 0.5);
   padding: 0.02em 0.4em;
   border-radius: 3px;
   white-space: nowrap;
@@ -630,7 +630,7 @@ footer {
   text-align: center;
   font-size: 0.85rem;
   color: #555;
-  border-top: 1px solid #b8c8d8;
+  border-top: 1px solid #b3c5dc;
 }
 
 /* =====================================================
