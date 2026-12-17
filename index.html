@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xuheng Li</title>
-  <link rel="stylesheet" href="style.css?v=20261217-research-stack" />
-  <link rel="preload" href="publications.json?v=20261217-iclr27" as="fetch" />
+  <link rel="stylesheet" href="style.css?v=20261217-venue-short" />
+  <link rel="preload" href="publications.json?v=20261217-iclr27-sf" as="fetch" />
 </head>
 <body>
 
@@ -180,14 +180,22 @@
       );
     }
 
+    // Turn a trailing "(ICLR)" into a highlighted "ICLR 2027" tag.
+    function highlightShortName(name, year) {
+      return name.replace(
+        /\s*\(([^)]+)\)\s*$/,
+        (_, short) => ` <strong class="venue-short">${short} ${year}</strong>`
+      );
+    }
+
     function buildVenue(pub) {
       if (pub.type === "conference" && pub.conference_name) {
-        let v = `In Proc. of ${pub.conference_name}`;
+        let v = `In Proc. of ${highlightShortName(pub.conference_name, pub.year)}`;
         if (pub.conference_location) v += ` · ${pub.conference_location}`;
         return v;
       }
       if (pub.type === "journal" && pub.journal_name) {
-        return pub.journal_name;
+        return highlightShortName(pub.journal_name, pub.year);
       }
       return "";
     }
@@ -262,7 +270,7 @@
         </section>`;
     }
 
-    fetch("publications.json?v=20261217-iclr27")
+    fetch("publications.json?v=20261217-iclr27-sf")
       .then(r => r.json())
       .then(pubs => {
         const container = document.getElementById("pub-container");
