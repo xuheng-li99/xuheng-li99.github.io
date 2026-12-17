@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xuheng Li</title>
-  <link rel="stylesheet" href="style.css?v=20261116-wider-content" />
+  <link rel="stylesheet" href="style.css?v=20261217-news-scroll" />
   <link rel="preload" href="publications.json?v=20261217-iclr27" as="fetch" />
 </head>
 <body>
@@ -61,7 +61,7 @@
       <section id="news">
         <h2 class="section-title"><span class="section-emoji" aria-hidden="true">🎉</span>News</h2>
         <div class="section-body">
-          <ul class="news-list">
+          <ul class="news-list" tabindex="0" aria-label="News (scrollable)">
             <li>
               <span class="news-date">Dec 2026</span>
               <div class="news-body">
@@ -158,6 +158,19 @@
   </footer>
 
   <script>
+    // Fade the bottom of the news list only while there is more to scroll to.
+    (function () {
+      const list = document.querySelector(".news-list");
+      if (!list) return;
+      const update = () => list.classList.toggle(
+        "has-more",
+        list.scrollTop + list.clientHeight < list.scrollHeight - 4
+      );
+      list.addEventListener("scroll", update, { passive: true });
+      window.addEventListener("resize", update);
+      update();
+    })();
+
     const SELF = "Xuheng Li";
 
     function boldSelf(authorsStr) {

@@ -273,7 +273,31 @@ section {
   display: flex;
   flex-direction: column;
   gap: var(--sp-sm);
+  max-height: 24rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-block-light) transparent;
 }
+
+.news-list:focus-visible {
+  outline: 2px solid var(--color-block-dark);
+  outline-offset: 4px;
+}
+
+/* Fade the bottom edge while more news is hidden below */
+.news-list.has-more {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 3rem), transparent);
+          mask-image: linear-gradient(to bottom, #000 calc(100% - 3rem), transparent);
+}
+
+.news-list::-webkit-scrollbar { width: 6px; }
+.news-list::-webkit-scrollbar-thumb {
+  background: var(--color-block-light);
+  border-radius: 3px;
+}
+.news-list::-webkit-scrollbar-thumb:hover { background: var(--color-block-dark); }
 
 .news-list li {
   display: flex;
