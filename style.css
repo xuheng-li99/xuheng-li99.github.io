@@ -267,6 +267,32 @@ section {
   text-decoration: none;
 }
 
+/* Icon-only profile links (CV, Scholar, LinkedIn, X, GitHub) */
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-block-light);
+  color: var(--color-block-dark);
+  transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+.icon-link svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: currentColor;
+}
+.icon-link svg[fill="none"] { fill: none; }
+.icon-link:hover,
+.icon-link:focus-visible {
+  background: var(--color-block-dark);
+  color: #ffffff;
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
 /* =====================================================
    News  (index page)
    ===================================================== */
