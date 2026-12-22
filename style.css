@@ -7,7 +7,8 @@
   --color-block-light:  rgb(201, 215, 233);   /* light slate blue       */
   --color-block-dark:   rgb( 62,  96, 137);   /* deeper slate blue      */
   --color-emphasis:     rgb(161,  56,  40);   /* terracotta / rust red  */
-  --color-link:         rgb( 80, 125, 180);   /* slate blue link        */
+  --color-link:         rgb( 35,  91, 170);   /* saturated deep blue    */
+  --color-link-hover:   rgb( 23,  67, 128);   /* darker blue on hover   */
 
   --font-sans: "Aptos", "Segoe UI", -apple-system, BlinkMacSystemFont,
                Helvetica, Arial, sans-serif;
@@ -59,7 +60,10 @@ a {
   color: var(--color-link);
   text-decoration: none;
 }
-a:hover { text-decoration: underline; }
+a:hover {
+  color: var(--color-link-hover);
+  text-decoration: underline;
+}
 
 /* =====================================================
    Layout

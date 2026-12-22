@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xuheng Li</title>
-  <link rel="stylesheet" href="style.css?v=20261221-research-menu" />
+  <link rel="stylesheet" href="style.css?v=20261222-deeper-links" />
   <link rel="preload" href="publications.json?v=20261217-iclr27-sf" as="fetch" />
 </head>
 <body>
@@ -70,7 +70,7 @@
               I received my B.Sc. at the <a href="https://www.math.pku.edu.cn/">School of Mathematical Sciences</a> at <a href="https://www.pku.edu.cn/">Peking University</a>.
             </p>
             <p>
-              My research focuses on <a href="#research-optimization">optimization</a> and <a href="#research-rl-llm">RL applied to the pre-training and post-training of LLMs</a>. I am also interested in <a href="#research-sampling">sampling-based methods, including diffusion models and their applications</a>.
+              My research focuses on <a href="#research-optimization">optimization in high dimensions</a> and <a href="#research-rl-llm">RL applied to the pre-training and post-training of LLMs</a>. I am also interested in <a href="#research-sampling">sampling-based methods, including diffusion models and their applications</a>.
               I am fascinated with in how the dynamics of high-dimensional models are shaped by the low-dimensional structure of the data and training algorithms.
             </p>
           </div>
@@ -312,10 +312,10 @@
     function buildResearchArea(area, pubs) {
       const areaPubs = pubs.filter(pub => pub.research_area === area.id);
       return `
-        <section class="research-theme" aria-labelledby="research-${area.id}">
+        <section id="research-${area.id}" class="research-theme" aria-labelledby="research-${area.id}-title">
           <div class="research-theme-heading">
             <span class="research-theme-number">${area.number}</span>
-            <h3 id="research-${area.id}">${area.title}</h3>
+            <h3 id="research-${area.id}-title">${area.title}</h3>
           </div>
           <div class="research-theme-main">
             <p class="research-theme-description">${area.description}</p>
