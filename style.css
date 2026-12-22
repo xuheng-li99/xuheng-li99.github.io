@@ -300,7 +300,7 @@ section {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: var(--sp-sm);
+  gap: 0.6rem;
   max-height: 24rem;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -330,10 +330,11 @@ section {
 .news-list li {
   display: flex;
   gap: var(--sp-md);
-  padding: var(--sp-md);
+  padding: 0.85rem 1rem;
   border-left: 4px solid var(--color-block-light);
   background: #fafafa;
   font-size: 0.95rem;
+  line-height: 1.5;
   transition: border-left-color 0.15s, background 0.15s;
 }
 
@@ -354,6 +355,10 @@ section {
 .news-body {
   flex: 1;
   min-width: 0;
+}
+
+.news-body > :last-child {
+  margin-bottom: 0;
 }
 
 .news-link-card {
@@ -466,7 +471,7 @@ section {
 }
 
 .pub-item {
-  padding: 1.15rem 0.35rem 1.2rem;
+  padding: 0.82rem 0.35rem 0.88rem;
   border-bottom: 1px solid #dbe2e8;
   transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease,
               padding-left 0.18s ease, padding-right 0.18s ease;
@@ -547,7 +552,7 @@ section {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  margin-top: 0.5rem;
+  margin-top: 0.35rem;
 }
 
 .badge {
@@ -766,7 +771,7 @@ footer {
 
   .news-list { max-height: 20rem; }
   .news-list li {
-    padding: 0.75rem 0.9rem;
+    padding: 0.65rem 0.8rem;
     font-size: 0.9rem;
   }
   .news-date { font-size: 0.8rem; }
