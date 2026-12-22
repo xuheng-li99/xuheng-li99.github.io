@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xuheng Li</title>
-  <link rel="stylesheet" href="style.css?v=20261221-compact-rows" />
+  <link rel="stylesheet" href="style.css?v=20261221-research-menu" />
   <link rel="preload" href="publications.json?v=20261217-iclr27-sf" as="fetch" />
 </head>
 <body>
@@ -16,7 +16,16 @@
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#news">News</a></li>
-        <li><a href="#research">Research</a></li>
+        <li class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+            Research
+          </button>
+          <ul class="nav-dropdown-menu" aria-label="Research areas">
+            <li><a href="#research-optimization">Optimization in High Dimensions</a></li>
+            <li><a href="#research-rl-llm">RL in Post-Training and Reasoning of LLMs</a></li>
+            <li><a href="#research-sampling">Sampling and Diffusion Models</a></li>
+          </ul>
+        </li>
       </ul>
     </div>
   </nav>
@@ -61,7 +70,7 @@
               I received my B.Sc. at the <a href="https://www.math.pku.edu.cn/">School of Mathematical Sciences</a> at <a href="https://www.pku.edu.cn/">Peking University</a>.
             </p>
             <p>
-              My research focuses on optimization and RL applied to the pre-training and post-training of LLMs. I am also interested in sampling based-methods, including the diffusion models and their applications.
+              My research focuses on <a href="#research-optimization">optimization</a> and <a href="#research-rl-llm">RL applied to the pre-training and post-training of LLMs</a>. I am also interested in <a href="#research-sampling">sampling-based methods, including diffusion models and their applications</a>.
               I am fascinated with in how the dynamics of high-dimensional models are shaped by the low-dimensional structure of the data and training algorithms.
             </p>
           </div>
@@ -169,6 +178,42 @@
   </footer>
 
   <script>
+    // Research navigation: hover/focus on desktop, click toggle on touch devices.
+    (function () {
+      const dropdown = document.querySelector(".nav-dropdown");
+      const trigger = dropdown?.querySelector(".nav-dropdown-trigger");
+      if (!dropdown || !trigger) return;
+
+      const setOpen = open => {
+        dropdown.classList.toggle("is-open", open);
+        trigger.setAttribute("aria-expanded", String(open));
+      };
+
+      trigger.addEventListener("click", event => {
+        event.stopPropagation();
+        setOpen(!dropdown.classList.contains("is-open"));
+      });
+      dropdown.addEventListener("mouseenter", () => trigger.setAttribute("aria-expanded", "true"));
+      dropdown.addEventListener("mouseleave", () => {
+        if (!dropdown.classList.contains("is-open")) trigger.setAttribute("aria-expanded", "false");
+      });
+      dropdown.addEventListener("focusout", event => {
+        if (!dropdown.contains(event.relatedTarget)) setOpen(false);
+      });
+      dropdown.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => setOpen(false));
+      });
+      document.addEventListener("click", event => {
+        if (!dropdown.contains(event.target)) setOpen(false);
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && dropdown.classList.contains("is-open")) {
+          setOpen(false);
+          trigger.focus();
+        }
+      });
+    })();
+
     // Fade the bottom of the news list only while there is more to scroll to.
     (function () {
       const list = document.querySelector(".news-list");
@@ -292,11 +337,9 @@
           .map(area => buildResearchArea(area, pubs))
           .join("");
 
-        if (["#publications", "#research"].includes(window.location.hash)) {
-          requestAnimationFrame(() => {
-            document.getElementById("research").scrollIntoView();
-          });
-        }
+        const targetId = window.location.hash.slice(1);
+        const target = document.getElementById(targetId);
+        if (target) requestAnimationFrame(() => target.scrollIntoView());
       })
       .catch(() => {
         document.getElementById("pub-container").innerHTML =
