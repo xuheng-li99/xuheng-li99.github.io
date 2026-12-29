@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xuheng Li</title>
-  <link rel="stylesheet" href="style.css?v=20261222-deeper-links" />
-  <link rel="preload" href="publications.json?v=20261217-iclr27-sf" as="fetch" />
+  <link rel="stylesheet" href="style.css?v=20261229-tweet-card" />
+  <link rel="preload" href="publications.json?v=20261229-linear-mg" as="fetch" />
 </head>
 <body>
 
@@ -71,7 +71,7 @@
             </p>
             <p>
               My research focuses on <a href="#research-optimization">optimization in high dimensions</a> and <a href="#research-rl-llm">RL applied to the pre-training and post-training of LLMs</a>. I am also interested in <a href="#research-sampling">sampling-based methods, including diffusion models and their applications</a>.
-              I am fascinated with in how the dynamics of high-dimensional models are shaped by the low-dimensional structure of the data and training algorithms.
+              I am fascinated by how the dynamics of high-dimensional models are shaped by the low-dimensional structure of the data and training algorithms.
             </p>
           </div>
         </div>
@@ -82,6 +82,30 @@
         <h2 class="section-title"><span class="section-emoji" aria-hidden="true">🎉</span>News</h2>
         <div class="section-body">
           <ul class="news-list" tabindex="0" aria-label="News (scrollable)">
+            <li>
+              <span class="news-date">Dec 2026</span>
+              <div class="news-body">
+                <p>
+                  New paper on arXiv: <a href="https://arxiv.org/abs/2612.45316">Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games</a>!
+                </p>
+                <a class="news-link-card" href="https://x.com/xuhengli_/status/2138010152267808828" target="_blank" rel="noreferrer">
+                  <span class="news-link-head">
+                    <span class="news-link-branding">
+                      <img class="news-brand-avatar" src="img/xuheng.jpeg" alt="" />
+                      <span class="news-link-source">Xuheng Li</span>
+                      <span class="news-brand news-brand-x" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                          <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932zM17.61 20.644h2.039L6.486 3.24H4.298z"/>
+                        </svg>
+                      </span>
+                    </span>
+                    <span class="news-link-date">December 29, 2026</span>
+                  </span>
+                  <span class="news-link-copy">🚀 We completely solved 2-player zero-sum linear Markov games!</span>
+                  <span class="news-link-copy news-link-copy-secondary">Here comes UE-CCE-LSVI, the first computationally efficient algorithm with nearly minimax regret in this setting! <span class="news-link-more">Show more</span></span>
+                </a>
+              </div>
+            </li>
             <li>
               <span class="news-date">Dec 2026</span>
               <div class="news-body">
@@ -97,7 +121,7 @@
                   </li>
                 </ul>
                 <p style="margin-top: 0.5rem;">
-                  Our paper MirrorTD: Constraint-Aware Diffusion Models for Mixed-Type EHR Time Series Generation is accepted by TMLR!
+                  Our paper <a href="https://openreview.net/forum?id=4vXf3BBRck">MirrorTD: Constraint-Aware Diffusion Models for Mixed-Type EHR Time Series Generation</a> is accepted by TMLR!
                 </p>
               </div>
             </li>
@@ -329,7 +353,7 @@
         </section>`;
     }
 
-    fetch("publications.json?v=20261217-iclr27-sf")
+    fetch("publications.json?v=20261229-linear-mg")
       .then(r => r.json())
       .then(pubs => {
         const container = document.getElementById("pub-container");

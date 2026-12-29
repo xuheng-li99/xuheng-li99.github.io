@@ -24,6 +24,15 @@
         "image": "img/Saturation-Insensitive Dueling Bandits.svg"
     },
     {
+        "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+        "authors": "Xuheng Li*, Qiwei Di*, Qingyue Zhao, Quanquan Gu",
+        "type": "preprint",
+        "research_area": "rl-llm",
+        "year": 2026,
+        "pdf": "https://arxiv.org/pdf/2612.45316",
+        "arxiv": "https://arxiv.org/abs/2612.45316"
+    },
+    {
         "title": "Settling the Burn-in Gap: Sharp Risk Bounds for Tail-Averaged SGD in Linear Regression",
         "authors": "Qingyue Zhao*, Xuheng Li*, Quanquan Gu",
         "type": "preprint",
@@ -48,7 +57,9 @@
         "type": "journal",
         "research_area": "sampling",
         "year": 2026,
-        "journal_name": "Transactions on Machine Learning Research (TMLR)"
+        "journal_name": "Transactions on Machine Learning Research (TMLR)",
+        "pdf": "https://openreview.net/pdf?id=4vXf3BBRck",
+        "openreview": "https://openreview.net/forum?id=4vXf3BBRck"
     },
     {
         "title": "Query-Efficient Rejection Sampling for Parallel Masked Diffusion",
@@ -60,7 +71,7 @@
         "arxiv": "https://arxiv.org/abs/2610.22238"
     },
     {
-        "title": "Understanding Off-vs On-Policy Distillation: A Tale of Distinct Training Objectives",
+        "title": "Understanding Off- vs On-Policy Distillation: A Tale of Distinct Training Objectives",
         "authors": "Qiwei Di, Xuheng Li, Kaixuan Ji, Chenggong Zhang, Heyang Zhao, Quanquan Gu",
         "type": "preprint",
         "research_area": "rl-llm",

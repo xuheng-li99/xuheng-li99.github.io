@@ -496,6 +496,14 @@ section {
   background: #ffffff;
 }
 
+.news-brand-avatar {
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 999px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
 .news-brand-x {
   background: #111111;
   color: #ffffff;
